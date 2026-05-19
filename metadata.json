@@ -1,0 +1,6 @@
+{
+  "name": "מעבדת מערכות בקרה",
+  "description": "אפליקציה אינטראקטיבית לניתוח ותכנון מערכות בקרה, כולל סימולציות זמן ובודי, ניקוויסט ו-Root Locus.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
